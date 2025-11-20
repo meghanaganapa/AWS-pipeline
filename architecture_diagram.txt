@@ -1,0 +1,1 @@
+S3 Raw → Glue Raw Crawler → Glue ETL → S3 Processed → Glue Processed Crawler → Redshift External Schema → Star Schema → Analytics
